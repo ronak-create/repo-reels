@@ -1,0 +1,26 @@
+{
+  "name": "Repo Reels",
+  "tagline": "Open source worth your time.",
+  "emoji": "🚀",
+  "instagramHandle": "",
+  "colors": {
+    "accent": "#6366F1",
+    "secondary": "#16A34A"
+  },
+  "logoBackground": "0E0F11",
+  "discord": {
+    "serverId": "",
+    "reviewChannelId": "",
+    "featuredChannelId": "",
+    "modLogChannelId": ""
+  },
+  "queue": {
+    "repo": "",
+    "utcOffsetMinutes": 330,
+    "timezoneLabel": "IST",
+    "slots": ["10:00", "15:00", "20:00"]
+  },
+  "stack": {
+    "topics": []
+  }
+}

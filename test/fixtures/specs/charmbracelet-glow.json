@@ -1,0 +1,348 @@
+{
+  "_todo": "Fill in hook, captionBeats (2-3 lines) and voiceoverScript (60-85 words), then run: pnpm reel render charmbracelet-glow",
+  "hook": "Markdown, but make it pretty",
+  "captionBeats": [
+    "Markdown with real colors",
+    "Finds every markdown file",
+    "Wrap to any width"
+  ],
+  "voiceoverScript": "Reading markdown in your terminal just got gorgeous. Point it at a file for real headings, colors, and code blocks. Lost? It finds every markdown file nearby. Need it narrower? Wrap text to any width. It's called Glow, a terminal markdown reader that brings out the beauty and power of the command line. It's built by Charm, open source and written in Go. Link's in the comments.",
+  "post": {
+    "title": "glow: read markdown in your terminal with style",
+    "pitch": "Glow lets you view markdown right in the CLI, complete with colors, headings, and code blocks. It even lets you wrap lines with the -w flag, so you can set any width you like.",
+    "hashtags": [
+      "#opensource",
+      "#devtools",
+      "#golang",
+      "#cli",
+      "#markdown"
+    ]
+  },
+  "version": 1,
+  "slug": "charmbracelet-glow",
+  "createdAt": "2026-10-02T21:12:35.626Z",
+  "updatedAt": "2026-10-05T15:33:00.116Z",
+  "repo": {
+    "owner": "charmbracelet",
+    "name": "glow",
+    "fullName": "charmbracelet/glow",
+    "url": "https://github.com/charmbracelet/glow",
+    "description": "Render markdown on the CLI, with pizzazz! 💅🏻",
+    "stars": 27569,
+    "forks": 781,
+    "language": "Go",
+    "topics": [
+      "cli",
+      "excitement",
+      "hacktoberfest",
+      "markdown"
+    ],
+    "homepage": null,
+    "defaultBranch": "main",
+    "license": "MIT",
+    "lastCommitAt": "2026-10-02T13:15:44Z",
+    "archived": false,
+    "readmePath": "README.md"
+  },
+  "owner": {
+    "login": "charmbracelet",
+    "name": "Charm",
+    "type": "Organization",
+    "url": "https://github.com/charmbracelet",
+    "avatarUrl": "https://avatars.githubusercontent.com/u/57376114?v=4",
+    "avatarFile": "assets/avatar.png",
+    "twitter": "charmcli"
+  },
+  "tier": {
+    "chosen": "A",
+    "candidates": [
+      "A",
+      "D",
+      "R"
+    ],
+    "reason": "video/GIF demo: 1 video/GIF demo in README",
+    "overridden": false
+  },
+  "media": [
+    {
+      "id": "video-01",
+      "role": "hook",
+      "kind": "video",
+      "file": "assets/video-01.mp4",
+      "sourceUrl": "https://github.com/user-attachments/assets/c2246366-f84b-4847-b431-32a61ca07b74",
+      "width": 1080,
+      "height": 608,
+      "duration": 7.5,
+      "sourceDuration": 7.5,
+      "alt": "Glow UI Demo",
+      "section": "Glow",
+      "readmeOrder": 5
+    }
+  ],
+  "filtered": [
+    {
+      "url": "https://img.shields.io/github/release/charmbracelet/glow.svg",
+      "reason": "badge/stats service (img.shields.io)"
+    },
+    {
+      "url": "https://godoc.org/github.com/golang/gddo?status.svg",
+      "reason": "SVG (badge/logo-like, not usable as video)"
+    },
+    {
+      "url": "https://github.com/charmbracelet/glow/workflows/build/badge.svg",
+      "reason": "CI status badge"
+    },
+    {
+      "url": "https://goreportcard.com/badge/charmbracelet/glow",
+      "reason": "badge/stats service (goreportcard.com)"
+    },
+    {
+      "url": "https://stuff.charm.sh/charm-badge.jpg",
+      "reason": "badge image (file name)"
+    },
+    {
+      "url": "https://stuff.charm.sh/glow/glow-banner-github.gif",
+      "reason": "animated banner (1200x270, branding, not a demo)"
+    }
+  ],
+  "readme": {
+    "intro": "Render markdown on the CLI, with pizzazz!",
+    "highlights": [
+      "What is it?",
+      "Installation"
+    ],
+    "blocks": [
+      {
+        "type": "heading",
+        "depth": 1,
+        "text": "Glow"
+      },
+      {
+        "type": "paragraph",
+        "text": "Render markdown on the CLI, with pizzazz!"
+      },
+      {
+        "type": "media",
+        "mediaId": "video-01"
+      },
+      {
+        "type": "heading",
+        "depth": 2,
+        "text": "What is it?"
+      },
+      {
+        "type": "paragraph",
+        "text": "Glow is a terminal based markdown reader designed from the ground up to bring out the beauty—and power—of the CLI."
+      },
+      {
+        "type": "paragraph",
+        "text": "Use it to discover markdown files, read documentation directly on the command line. Glow will find local markdown files in subdirectories or a local Git repository."
+      },
+      {
+        "type": "heading",
+        "depth": 2,
+        "text": "Installation"
+      },
+      {
+        "type": "heading",
+        "depth": 3,
+        "text": "Package Manager"
+      },
+      {
+        "type": "code",
+        "lang": "bash",
+        "text": "# macOS or Linux\nbrew install glow"
+      },
+      {
+        "type": "code",
+        "lang": "bash",
+        "text": "# macOS (with MacPorts)\nsudo port install glow"
+      },
+      {
+        "type": "code",
+        "lang": "bash",
+        "text": "# Arch Linux (btw)\npacman -S glow"
+      },
+      {
+        "type": "code",
+        "lang": "bash",
+        "text": "# Void Linux\nxbps-install -S glow"
+      },
+      {
+        "type": "code",
+        "lang": "bash",
+        "text": "# Nix shell\nnix-shell -p glow --command glow"
+      },
+      {
+        "type": "heading",
+        "depth": 3,
+        "text": "Go"
+      },
+      {
+        "type": "paragraph",
+        "text": "Or just install it with `go`:"
+      },
+      {
+        "type": "code",
+        "lang": "bash",
+        "text": "go install charm.land/glow/v3@latest"
+      },
+      {
+        "type": "heading",
+        "depth": 3,
+        "text": "Build (requires Go 1.21+)"
+      },
+      {
+        "type": "code",
+        "lang": "bash",
+        "text": "git clone https://github.com/charmbracelet/glow.git\ncd glow\ngo build"
+      },
+      {
+        "type": "heading",
+        "depth": 2,
+        "text": "The TUI"
+      },
+      {
+        "type": "paragraph",
+        "text": "Simply run `glow` without arguments to start the textual user interface and browse local. Glow will find local markdown files in the current directory and below or, if you’re in a Git repository, Glow will search the repo."
+      },
+      {
+        "type": "paragraph",
+        "text": "Markdown files can be read with Glow's high-performance pager. Most of the keystrokes you know from `less` are the same, but you can press `?` to list the hotkeys."
+      },
+      {
+        "type": "heading",
+        "depth": 2,
+        "text": "The CLI"
+      },
+      {
+        "type": "paragraph",
+        "text": "In addition to a TUI, Glow has a CLI for working with Markdown. To format a document use a markdown source as the primary argument:"
+      },
+      {
+        "type": "code",
+        "lang": "bash",
+        "text": "# Read from file\nglow README.md\n\n# Read from stdin\necho \"[Glow](https://github.com/charmbracelet/glow)\" | glow -\n\n# Fetch README from GitHub / GitLab\nglow github.com/charmbracelet/glow\n\n# Fetch markdown from HTTP\nglow https://host.tld/file.md"
+      },
+      {
+        "type": "heading",
+        "depth": 3,
+        "text": "Word Wrapping"
+      },
+      {
+        "type": "paragraph",
+        "text": "The `-w` flag lets you set a maximum width at which the output will be wrapped:"
+      },
+      {
+        "type": "code",
+        "lang": "bash",
+        "text": "glow -w 60"
+      },
+      {
+        "type": "heading",
+        "depth": 3,
+        "text": "Paging"
+      },
+      {
+        "type": "paragraph",
+        "text": "CLI output can be displayed in your preferred pager with the `-p` flag. This defaults to the ANSI-aware `less -r` if `$PAGER` is not explicitly set."
+      },
+      {
+        "type": "heading",
+        "depth": 3,
+        "text": "Styles"
+      },
+      {
+        "type": "paragraph",
+        "text": "You can choose a style with the `-s` flag. When no flag is provided `glow` tries to detect your terminal's current background color and automatically picks either the `dark` or the `light` style for you."
+      },
+      {
+        "type": "code",
+        "lang": "bash",
+        "text": "glow -s [dark|light]"
+      },
+      {
+        "type": "paragraph",
+        "text": "Alternatively you can also supply a custom JSON stylesheet:"
+      },
+      {
+        "type": "code",
+        "lang": "bash",
+        "text": "glow -s mystyle.json"
+      },
+      {
+        "type": "paragraph",
+        "text": "For additional usage details see:"
+      },
+      {
+        "type": "heading",
+        "depth": 2,
+        "text": "The Config File"
+      },
+      {
+        "type": "paragraph",
+        "text": "If you find yourself supplying the same flags to `glow` all the time, it's probably a good idea to create a config file. Run `glow config`, which will open it in your favorite $EDITOR. Alternatively you can manually put a file named `glow.yml` in the default config path of you platform. If you're not sure where that is, please refer to `glow --help`."
+      },
+      {
+        "type": "paragraph",
+        "text": "Here's an example config:"
+      },
+      {
+        "type": "code",
+        "lang": "yaml",
+        "text": "# style name or JSON path (default \"auto\")\nstyle: \"light\"\n# mouse wheel support (TUI-mode only)\nmouse: true\n# use pager to display markdown\npager: true\n# at which column should we word wrap?\nwidth: 80\n# show all files, including hidden and ignored.\nall: false\n# show line numbers (TUI-mode only)\nshowLineNumbers: false\n…"
+      },
+      {
+        "type": "heading",
+        "depth": 2,
+        "text": "Feedback"
+      },
+      {
+        "type": "paragraph",
+        "text": "We’d love to hear your thoughts on this project. Feel free to drop us a note!"
+      },
+      {
+        "type": "list",
+        "ordered": false,
+        "items": [
+          "Twitter",
+          "The Fediverse",
+          "Discord"
+        ]
+      }
+    ]
+  },
+  "terminal": {
+    "commands": [
+      {
+        "cmd": "brew install glow",
+        "output": [],
+        "kind": "install"
+      },
+      {
+        "cmd": "glow -w 60",
+        "output": [],
+        "kind": "usage"
+      },
+      {
+        "cmd": "glow --help",
+        "output": [],
+        "kind": "usage"
+      },
+      {
+        "cmd": "glow README.md",
+        "output": [],
+        "kind": "usage"
+      }
+    ],
+    "binaries": [
+      "glow"
+    ],
+    "cliSignals": [
+      "topics: cli",
+      "8 README commands invoke `glow`"
+    ]
+  },
+  "site": null,
+  "warnings": []
+}

@@ -1,0 +1,330 @@
+{
+  "_todo": "Fill in hook, captionBeats (2-3 lines) and voiceoverScript (60-85 words), then run: pnpm reel render excalidraw-excalidraw",
+  "hook": "Diagrams that look hand-drawn",
+  "captionBeats": [
+    "Hand-drawn style",
+    "Collaborate in real time",
+    "End-to-end encrypted"
+  ],
+  "voiceoverScript": "Someone built a whiteboard that makes every diagram look hand-drawn. Sketch flowcharts, wireframes, or whatever you like, all in that hand-drawn style. Working with a team? Share a link and collaborate in real time. Worried about privacy? Every session is end-to-end encrypted. It's called Excalidraw, an infinite open-source whiteboard that runs in your browser and even works offline. It's built by the Excalidraw team, open source and written in TypeScript. Link's in the comments.",
+  "post": {
+    "title": "excalidraw: hand-drawn whiteboard that works offline",
+    "pitch": "A browser-based infinite canvas that draws diagrams in a hand-sketched style. It supports real-time collaboration with end-to-end encryption and works offline as a PWA, all written in TypeScript.",
+    "hashtags": [
+      "#opensource",
+      "#typescript",
+      "#whiteboard",
+      "#collaboration",
+      "#canvas"
+    ]
+  },
+  "version": 1,
+  "slug": "excalidraw-excalidraw",
+  "createdAt": "2026-10-02T21:12:43.894Z",
+  "updatedAt": "2026-10-05T15:33:17.937Z",
+  "repo": {
+    "owner": "excalidraw",
+    "name": "excalidraw",
+    "fullName": "excalidraw/excalidraw",
+    "url": "https://github.com/excalidraw/excalidraw",
+    "description": "Virtual whiteboard for sketching hand-drawn like diagrams",
+    "stars": 133492,
+    "forks": 15569,
+    "language": "TypeScript",
+    "topics": [
+      "canvas",
+      "collaboration",
+      "diagrams",
+      "drawing",
+      "hacktoberfest",
+      "productivity",
+      "whiteboard"
+    ],
+    "homepage": "https://excalidraw.com/",
+    "defaultBranch": "master",
+    "license": "MIT",
+    "lastCommitAt": "2026-10-01T14:39:40Z",
+    "archived": false,
+    "readmePath": "README.md"
+  },
+  "owner": {
+    "login": "excalidraw",
+    "name": "Excalidraw",
+    "type": "Organization",
+    "url": "https://github.com/excalidraw",
+    "avatarUrl": "https://avatars.githubusercontent.com/u/59452120?v=4",
+    "avatarFile": "assets/avatar.png",
+    "twitter": "excalidraw"
+  },
+  "tier": {
+    "chosen": "B",
+    "candidates": [
+      "B",
+      "C",
+      "R"
+    ],
+    "reason": "screenshots (Ken Burns): 1 screenshot in README",
+    "overridden": false
+  },
+  "media": [
+    {
+      "id": "logo-01",
+      "role": "logo",
+      "kind": "image",
+      "file": "assets/logo-01.png",
+      "sourceUrl": "https://excalidraw.nyc3.cdn.digitaloceanspaces.com/github/excalidraw_github_cover_2_dark.png",
+      "width": 1280,
+      "height": 336,
+      "duration": 0,
+      "sourceDuration": 0,
+      "alt": "Excalidraw",
+      "section": null,
+      "readmeOrder": 0
+    },
+    {
+      "id": "image-01",
+      "role": "screenshot",
+      "kind": "image",
+      "file": "assets/image-01.png",
+      "sourceUrl": "https://excalidraw.nyc3.cdn.digitaloceanspaces.com/github%2Fproduct_showcase.png",
+      "width": 1660,
+      "height": 1161,
+      "duration": 0,
+      "sourceDuration": 0,
+      "alt": "Product showcase",
+      "section": null,
+      "readmeOrder": 7
+    }
+  ],
+  "filtered": [
+    {
+      "url": "https://img.shields.io/badge/license-MIT-blue.svg",
+      "reason": "badge/stats service (img.shields.io)"
+    },
+    {
+      "url": "https://img.shields.io/npm/dm/@excalidraw/excalidraw",
+      "reason": "badge/stats service (img.shields.io)"
+    },
+    {
+      "url": "https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat",
+      "reason": "badge/stats service (img.shields.io)"
+    },
+    {
+      "url": "https://img.shields.io/discord/723672430744174682?color=738ad6&label=Chat%20on%20Discord&logo=discord&logoColor=ffffff&widget=false",
+      "reason": "badge/stats service (img.shields.io)"
+    },
+    {
+      "url": "https://deepwiki.com/badge.svg",
+      "reason": "badge/stats service (deepwiki.com)"
+    },
+    {
+      "url": "https://img.shields.io/twitter/follow/excalidraw.svg?label=follow+@excalidraw&style=social&logo=twitter",
+      "reason": "badge/stats service (img.shields.io)"
+    },
+    {
+      "url": "https://opencollective.com/excalidraw/tiers/sponsors/0/avatar.svg?avatarHeight=120",
+      "reason": "badge/stats service (opencollective.com)"
+    },
+    {
+      "url": "https://opencollective.com/excalidraw/tiers/sponsors/1/avatar.svg?avatarHeight=120",
+      "reason": "badge/stats service (opencollective.com)"
+    },
+    {
+      "url": "https://opencollective.com/excalidraw/tiers/sponsors/2/avatar.svg?avatarHeight=120",
+      "reason": "badge/stats service (opencollective.com)"
+    },
+    {
+      "url": "https://opencollective.com/excalidraw/tiers/sponsors/3/avatar.svg?avatarHeight=120",
+      "reason": "badge/stats service (opencollective.com)"
+    },
+    {
+      "url": "https://opencollective.com/excalidraw/tiers/sponsors/4/avatar.svg?avatarHeight=120",
+      "reason": "badge/stats service (opencollective.com)"
+    },
+    {
+      "url": "https://opencollective.com/excalidraw/tiers/sponsors/5/avatar.svg?avatarHeight=120",
+      "reason": "badge/stats service (opencollective.com)"
+    },
+    {
+      "url": "https://opencollective.com/excalidraw/tiers/sponsors/6/avatar.svg?avatarHeight=120",
+      "reason": "badge/stats service (opencollective.com)"
+    },
+    {
+      "url": "https://opencollective.com/excalidraw/tiers/sponsors/7/avatar.svg?avatarHeight=120",
+      "reason": "badge/stats service (opencollective.com)"
+    },
+    {
+      "url": "https://opencollective.com/excalidraw/tiers/sponsors/8/avatar.svg?avatarHeight=120",
+      "reason": "badge/stats service (opencollective.com)"
+    },
+    {
+      "url": "https://opencollective.com/excalidraw/tiers/sponsors/9/avatar.svg?avatarHeight=120",
+      "reason": "badge/stats service (opencollective.com)"
+    },
+    {
+      "url": "https://opencollective.com/excalidraw/tiers/sponsors/10/avatar.svg?avatarHeight=120",
+      "reason": "badge/stats service (opencollective.com)"
+    },
+    {
+      "url": "https://opencollective.com/excalidraw/tiers/backers.svg?avatarHeight=32",
+      "reason": "badge/stats service (opencollective.com)"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/excalidraw/excalidraw/master/.github/assets/vercel.svg",
+      "reason": "SVG (badge/logo-like, not usable as video)"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/excalidraw/excalidraw/master/.github/assets/sentry.svg",
+      "reason": "SVG (badge/logo-like, not usable as video)"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/excalidraw/excalidraw/master/.github/assets/crowdin.svg",
+      "reason": "SVG (badge/logo-like, not usable as video)"
+    }
+  ],
+  "readme": {
+    "intro": "An open source virtual hand-drawn style whiteboard. Collaborative and end-to-end encrypted.",
+    "highlights": [
+      "Features",
+      "Quick start"
+    ],
+    "blocks": [
+      {
+        "type": "media",
+        "mediaId": "logo-01"
+      },
+      {
+        "type": "paragraph",
+        "text": "An open source virtual hand-drawn style whiteboard. Collaborative and end-to-end encrypted."
+      },
+      {
+        "type": "paragraph",
+        "text": "Create beautiful hand-drawn like diagrams, wireframes, or whatever you like."
+      },
+      {
+        "type": "media",
+        "mediaId": "image-01"
+      },
+      {
+        "type": "heading",
+        "depth": 2,
+        "text": "Features"
+      },
+      {
+        "type": "paragraph",
+        "text": "The Excalidraw editor (npm package) supports:"
+      },
+      {
+        "type": "list",
+        "ordered": false,
+        "items": [
+          "💯 Free & open-source.",
+          "🎨 Infinite, canvas-based whiteboard.",
+          "✍️ Hand-drawn like style.",
+          "🌓 Dark mode.",
+          "🏗️ Customizable.",
+          "📷 Image support.",
+          "😀 Shape libraries support.",
+          "🌐 Localization (i18n) support."
+        ]
+      },
+      {
+        "type": "heading",
+        "depth": 2,
+        "text": "Excalidraw.com"
+      },
+      {
+        "type": "paragraph",
+        "text": "The app hosted at excalidraw.com is a minimal showcase of what you can build with Excalidraw. Its source code is part of this repository as well, and the app features:"
+      },
+      {
+        "type": "list",
+        "ordered": false,
+        "items": [
+          "📡 PWA support (works offline).",
+          "🤼 Real-time collaboration.",
+          "🔒 End-to-end encryption.",
+          "💾 Local-first support (autosaves to the browser).",
+          "🔗 Shareable links (export to a readonly link you can share with others)."
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "We'll be adding these features as drop-in plugins for the npm package in the future."
+      },
+      {
+        "type": "heading",
+        "depth": 2,
+        "text": "Quick start"
+      },
+      {
+        "type": "paragraph",
+        "text": "**Note:** following instructions are for installing the Excalidraw npm package when integrating Excalidraw into your own app. To run the repository locally for development, please refer to our Development Guide."
+      },
+      {
+        "type": "paragraph",
+        "text": "Use `npm` or `yarn` to install the package."
+      },
+      {
+        "type": "code",
+        "lang": "bash",
+        "text": "npm install react react-dom @excalidraw/excalidraw\n# or\nyarn add react react-dom @excalidraw/excalidraw"
+      },
+      {
+        "type": "paragraph",
+        "text": "Check out our documentation for more details!"
+      },
+      {
+        "type": "heading",
+        "depth": 2,
+        "text": "Integrations"
+      },
+      {
+        "type": "list",
+        "ordered": false,
+        "items": [
+          "VScode extension",
+          "npm package"
+        ]
+      },
+      {
+        "type": "heading",
+        "depth": 2,
+        "text": "Who's integrating Excalidraw"
+      },
+      {
+        "type": "heading",
+        "depth": 2,
+        "text": "Thank you for supporting Excalidraw"
+      },
+      {
+        "type": "media",
+        "mediaId": null
+      },
+      {
+        "type": "paragraph",
+        "text": "Last but not least, we're thankful to these companies for offering their services for free:"
+      }
+    ]
+  },
+  "terminal": {
+    "commands": [
+      {
+        "cmd": "npm install react react-dom @excalidraw/excalidraw",
+        "output": [],
+        "kind": "install"
+      }
+    ],
+    "binaries": [
+      "excalidraw"
+    ],
+    "cliSignals": []
+  },
+  "site": {
+    "url": "https://excalidraw.com/",
+    "recording": null
+  },
+  "warnings": [
+    "Only 1 screenshot; the demo scene will reuse it."
+  ]
+}

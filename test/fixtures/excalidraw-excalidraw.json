@@ -1,0 +1,16 @@
+{
+  "owner": "excalidraw",
+  "repo": "excalidraw",
+  "branch": "master",
+  "readmePath": "README.md",
+  "topics": [
+    "canvas",
+    "collaboration",
+    "diagrams",
+    "drawing",
+    "hacktoberfest",
+    "productivity",
+    "whiteboard"
+  ],
+  "homepage": "https://excalidraw.com"
+}

@@ -1,0 +1,62 @@
+{
+  "name": "repo-reels",
+  "version": "0.0.0",
+  "private": true,
+  "description": "Turn a GitHub repo into a vertical reel, review it in Discord, post it to Instagram.",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "reel": "tsx src/cli/index.ts",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "discord:review": "tsx src/discord/cli.ts review",
+    "discord:bot": "tsx src/discord/bot.ts",
+    "bot:autostart": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/bot.ps1 install",
+    "bot:autostart:remove": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/bot.ps1 uninstall",
+    "bot:start": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/bot.ps1 start",
+    "bot:stop": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/bot.ps1 stop",
+    "bot:status": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/bot.ps1 status",
+    "bot:log": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/bot.ps1 log",
+    "daily:install": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/daily.ps1 install",
+    "daily:remove": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/daily.ps1 uninstall",
+    "daily:run": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/daily.ps1 run",
+    "daily:status": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/daily.ps1 status"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.25.0",
+    "@fontsource/jetbrains-mono": "^5.3.0",
+    "@fontsource/nunito": "^5.3.0",
+    "@huggingface/transformers": "^3.8.1",
+    "@remotion/bundler": "4.0.532",
+    "@remotion/cli": "4.0.532",
+    "@remotion/fonts": "4.0.532",
+    "@remotion/install-whisper-cpp": "4.0.532",
+    "@remotion/renderer": "4.0.532",
+    "cac": "^7.0.0",
+    "discord.js": "^14.27.0",
+    "dotenv": "^18.0.5",
+    "kokoro-js": "^1.2.1",
+    "marked": "^18.0.14",
+    "picocolors": "^1.1.1",
+    "playwright": "^1.63.0",
+    "react": "^19.3.0",
+    "react-dom": "^19.3.0",
+    "remotion": "4.0.532",
+    "zod": "^4.6.5"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.4",
+    "@types/react": "^19.3.0",
+    "@types/react-dom": "^19.3.0",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2",
+    "vitest": "^5.0.3"
+  },
+  "pnpm": {
+    "onlyBuiltDependencies": [
+      "esbuild"
+    ]
+  }
+}

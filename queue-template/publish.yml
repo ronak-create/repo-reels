@@ -1,0 +1,139 @@
+name: Publish
+
+# Copied into your private queue repo by scripts/queue-setup.sh. Publishes the one reel that's due
+# (schedule.json): #featured, Instagram and the review post, the same path as Discord's Approve.
+# Then the outcome (published.json, review.json, the attempt) is committed back to the queue repo.
+on:
+  schedule:
+    # Hourly, so changing the posting times in org.config.json needs no edit here. GitHub runs
+    # schedules late and drops some; for punctual posting add the Clock (queue-template/README.md).
+    - cron: "37 * * * *"
+  workflow_dispatch:
+    inputs:
+      check:
+        description: "Check the setup on the next reel (install, secrets, Instagram, Discord) without posting"
+        type: boolean
+        default: false
+
+concurrency:
+  group: publish
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Keep the Clock going
+        if: vars.CLOCK_REPO != ''
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ secrets.CODE_TOKEN }}
+          CLOCK_REPO: ${{ vars.CLOCK_REPO }}
+        run: |
+          active=$(gh run list -R "$CLOCK_REPO" -w clock.yml -L 20 --json status --jq "[.[] | select(.status != \"completed\")] | length")
+          [ "$active" != 0 ] || gh workflow run clock.yml -R "$CLOCK_REPO"
+
+      - name: Check out the queue (schedule only)
+        uses: actions/checkout@v4
+        with:
+          path: queue
+          sparse-checkout: schedule.json
+          sparse-checkout-cone-mode: false
+
+      - name: Anything due?
+        id: due
+        working-directory: queue
+        env:
+          CHECK: ${{ inputs.check }}
+        run: |
+          node -e '
+            const q = require("./schedule.json"), now = Date.now();
+            const open = q.items.filter((i) => !i.doneAt && !i.gaveUpAt && i.attempts < 3 && Date.parse(i.at) <= now
+              && (!i.attempts || now - Date.parse(i.lastTry) >= 50 * 60e3));
+            // Check mode: the next reel that is not out yet, due or not.
+            const pick = process.env.CHECK === "true" ? q.items.filter((i) => !i.doneAt).slice(0, 1) : open;
+            console.log(pick.length ? `due: ${pick.map((i) => i.slug).join(", ")}` : "nothing due");
+            require("fs").appendFileSync(process.env.GITHUB_OUTPUT, `slugs=${pick.map((i) => i.slug).join(" ")}\n`);
+          '
+
+      - name: Check out the code
+        if: steps.due.outputs.slugs != ''
+        uses: actions/checkout@v4
+        with:
+          repository: ${{ vars.CODE_REPO }}
+          token: ${{ secrets.CODE_TOKEN }}
+          path: app
+
+      - name: Fetch the due reels
+        if: steps.due.outputs.slugs != ''
+        working-directory: queue
+        run: |
+          git sparse-checkout add $(for s in ${{ steps.due.outputs.slugs }}; do printf 'reels/%s/ ' "$s"; done)
+          mv "$GITHUB_WORKSPACE/queue" "$GITHUB_WORKSPACE/app/.queue"
+
+      - uses: pnpm/action-setup@v4
+        if: steps.due.outputs.slugs != ''
+        with:
+          version: 10
+
+      - uses: actions/setup-node@v4
+        if: steps.due.outputs.slugs != ''
+        with:
+          node-version: 24
+          cache: pnpm
+          cache-dependency-path: app/pnpm-lock.yaml
+
+      - name: Install
+        if: steps.due.outputs.slugs != ''
+        working-directory: app
+        run: pnpm install --frozen-lockfile
+
+      - name: Sign-ins
+        if: steps.due.outputs.slugs != ''
+        working-directory: app
+        env:
+          ENV_FILE: ${{ secrets.ENV_FILE }}
+          AUTH_INSTAGRAM: ${{ secrets.AUTH_INSTAGRAM }}
+        run: |
+          # Without them publishing would fail and use up the reel's tries; stop before touching the schedule.
+          if [ -z "$ENV_FILE" ] || [ -z "$AUTH_INSTAGRAM" ]; then
+            echo "::error::Secrets ENV_FILE and AUTH_INSTAGRAM must be set (bash scripts/queue-setup.sh)"; exit 1
+          fi
+          printf '%s\n' "$ENV_FILE" > .env
+          mkdir -p .auth
+          printf '%s' "$AUTH_INSTAGRAM" > .auth/instagram.json
+
+      - name: Check the setup (nothing is posted)
+        if: steps.due.outputs.slugs != '' && inputs.check
+        working-directory: app
+        env:
+          NO_COLOR: "1"
+          SLUG: ${{ steps.due.outputs.slugs }}
+        run: |
+          mkdir -p reels && cp -r ".queue/reels/$SLUG" reels/
+          pnpm reel publish "$SLUG" --dry-run
+          pnpm reel auth instagram
+          pnpm discord:review "$SLUG" --dry-run
+
+      - name: Publish
+        if: steps.due.outputs.slugs != '' && !inputs.check
+        working-directory: app
+        env:
+          NO_COLOR: "1"
+        run: pnpm reel queue run
+
+      - name: Save the outcome
+        if: always() && steps.due.outputs.slugs != '' && !inputs.check
+        working-directory: app/.queue
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git diff --cached --quiet && exit 0
+          git commit -q -m "Run: ${{ steps.due.outputs.slugs }}"
+          for i in 1 2 3; do git push -q && exit 0; git pull -q --rebase; done
+          exit 1

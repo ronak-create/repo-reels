@@ -1,0 +1,950 @@
+{
+  "_todo": "Fill in hook, captionBeats (2-3 lines) and voiceoverScript (60-85 words), then run: pnpm reel render jesseduffield-lazygit",
+  "hook": "Git, but you'll actually enjoy it",
+  "captionBeats": [
+    "Stage single lines",
+    "Rebase without the pain",
+    "Cherry-pick in one key"
+  ],
+  "voiceoverScript": "Someone built a Git tool you'll actually enjoy. Want to stage just one line? Press space. Messy history? Interactive rebase takes a few keystrokes. You can even cherry-pick commits, which, honestly, we respect. It's called lazygit, a terminal UI that shows your branches, commits, and changes at a glance, so you stop memorizing commands. It was built by Jesse Duffield, and it's open source, written in Go. Link's in the comments.",
+  "post": {
+    "title": "lazygit makes Git actually enjoyable",
+    "pitch": "A terminal UI that lets you stage single lines with a space bar press and run interactive rebases in a few keystrokes. It shows branches, commits, and changes at a glance so you stop memorizing git commands.",
+    "hashtags": [
+      "#opensource",
+      "#devtools",
+      "#golang",
+      "#cli",
+      "#git"
+    ]
+  },
+  "pronunciations": {
+    "lazygit": "lazy git"
+  },
+  "version": 1,
+  "slug": "jesseduffield-lazygit",
+  "createdAt": "2026-10-02T19:21:24.274Z",
+  "updatedAt": "2026-10-05T15:32:55.228Z",
+  "repo": {
+    "owner": "jesseduffield",
+    "name": "lazygit",
+    "fullName": "jesseduffield/lazygit",
+    "url": "https://github.com/jesseduffield/lazygit",
+    "description": "simple terminal UI for git commands",
+    "stars": 82889,
+    "forks": 3061,
+    "language": "Go",
+    "topics": [
+      "cli",
+      "git",
+      "terminal"
+    ],
+    "homepage": null,
+    "defaultBranch": "master",
+    "license": "MIT",
+    "lastCommitAt": "2026-10-04T17:00:35Z",
+    "archived": false,
+    "readmePath": "README.md"
+  },
+  "owner": {
+    "login": "jesseduffield",
+    "name": "Jesse Duffield",
+    "type": "User",
+    "url": "https://github.com/jesseduffield",
+    "avatarUrl": "https://avatars.githubusercontent.com/u/8456633?v=4",
+    "avatarFile": "assets/avatar.png",
+    "twitter": "DuffieldJesse"
+  },
+  "tier": {
+    "chosen": "A",
+    "candidates": [
+      "A",
+      "D",
+      "R"
+    ],
+    "reason": "video/GIF demo: 6 video/GIF demos in README",
+    "overridden": false
+  },
+  "media": [
+    {
+      "id": "logo-01",
+      "role": "logo",
+      "kind": "image",
+      "file": "assets/logo-01.png",
+      "sourceUrl": "https://user-images.githubusercontent.com/8456633/174470852-339b5011-5800-4bb9-a628-ff230aa8cd4e.png",
+      "width": 1072,
+      "height": 1090,
+      "duration": 0,
+      "sourceDuration": 0,
+      "alt": "",
+      "section": null,
+      "readmeOrder": 3
+    },
+    {
+      "id": "video-01",
+      "role": "hook",
+      "kind": "video",
+      "file": "assets/video-01.mp4",
+      "sourceUrl": "https://raw.githubusercontent.com/jesseduffield/lazygit/assets/demo/commit_and_push-compressed.gif",
+      "width": 1080,
+      "height": 784,
+      "duration": 14.17,
+      "sourceDuration": 14.15,
+      "alt": "commit_and_push",
+      "section": null,
+      "readmeOrder": 11
+    },
+    {
+      "id": "video-02",
+      "role": "demo",
+      "kind": "video",
+      "file": "assets/video-02.mp4",
+      "sourceUrl": "https://raw.githubusercontent.com/jesseduffield/lazygit/assets/demo/stage_lines-compressed.gif",
+      "width": 1080,
+      "height": 784,
+      "duration": 12.43,
+      "sourceDuration": 12.44,
+      "alt": "stage_lines",
+      "section": "Stage individual lines",
+      "readmeOrder": 112
+    },
+    {
+      "id": "video-03",
+      "role": "demo",
+      "kind": "video",
+      "file": "assets/video-03.mp4",
+      "sourceUrl": "https://raw.githubusercontent.com/jesseduffield/lazygit/assets/demo/interactive_rebase-compressed.gif",
+      "width": 1080,
+      "height": 784,
+      "duration": 13.37,
+      "sourceDuration": 13.36,
+      "alt": "interactive_rebase",
+      "section": "Interactive Rebase",
+      "readmeOrder": 113
+    },
+    {
+      "id": "video-04",
+      "role": "demo",
+      "kind": "video",
+      "file": "assets/video-04.mp4",
+      "sourceUrl": "https://raw.githubusercontent.com/jesseduffield/lazygit/assets/demo/cherry_pick-compressed.gif",
+      "width": 1080,
+      "height": 784,
+      "duration": 11.8,
+      "sourceDuration": 11.81,
+      "alt": "cherry_pick",
+      "section": "Cherry-pick",
+      "readmeOrder": 114
+    },
+    {
+      "id": "video-05",
+      "role": "demo",
+      "kind": "video",
+      "file": "assets/video-05.mp4",
+      "sourceUrl": "https://raw.githubusercontent.com/jesseduffield/lazygit/assets/demo/bisect-compressed.gif",
+      "width": 1080,
+      "height": 784,
+      "duration": 17.7,
+      "sourceDuration": 17.69,
+      "alt": "bisect",
+      "section": "Bisect",
+      "readmeOrder": 115
+    },
+    {
+      "id": "video-06",
+      "role": "demo",
+      "kind": "video",
+      "file": "assets/video-06.mp4",
+      "sourceUrl": "https://raw.githubusercontent.com/jesseduffield/lazygit/assets/demo/nuke_working_tree-compressed.gif",
+      "width": 1080,
+      "height": 784,
+      "duration": 8.47,
+      "sourceDuration": 8.46,
+      "alt": "Nuke working tree",
+      "section": "Nuke the working tree",
+      "readmeOrder": 116
+    }
+  ],
+  "filtered": [
+    {
+      "url": "https://raw.githubusercontent.com/warpdotdev/brand-assets/main/Github/Sponsor/Warp-Github-LG-02.png",
+      "reason": "sponsor/ad/contributors section"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/jesseduffield/lazygit/assets/tuple.png",
+      "reason": "sponsor/ad/contributors section"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/jesseduffield/lazygit/assets/subble.webp",
+      "reason": "sponsor/ad/contributors section"
+    },
+    {
+      "url": "https://img.shields.io/github/downloads/jesseduffield/lazygit/total",
+      "reason": "badge/stats service (img.shields.io)"
+    },
+    {
+      "url": "https://goreportcard.com/badge/github.com/jesseduffield/lazygit",
+      "reason": "badge/stats service (goreportcard.com)"
+    },
+    {
+      "url": "https://app.codacy.com/project/badge/Grade/f46416b715d74622895657935fcada21",
+      "reason": "badge/stats service (app.codacy.com)"
+    },
+    {
+      "url": "https://app.codacy.com/project/badge/Coverage/f46416b715d74622895657935fcada21",
+      "reason": "badge/stats service (app.codacy.com)"
+    },
+    {
+      "url": "https://img.shields.io/badge/linted%20by-golangci--lint-brightgreen",
+      "reason": "badge/stats service (img.shields.io)"
+    },
+    {
+      "url": "https://img.shields.io/github/v/tag/jesseduffield/lazygit?color=blue",
+      "reason": "badge/stats service (img.shields.io)"
+    },
+    {
+      "url": "https://img.shields.io/homebrew/v/lazygit?color=blue",
+      "reason": "badge/stats service (img.shields.io)"
+    },
+    {
+      "url": "https://github.com/intabulas.png",
+      "reason": "GitHub user avatar"
+    },
+    {
+      "url": "https://github.com/peppy.png",
+      "reason": "GitHub user avatar"
+    },
+    {
+      "url": "https://github.com/piot.png",
+      "reason": "GitHub user avatar"
+    },
+    {
+      "url": "https://github.com/oliverguenther.png",
+      "reason": "GitHub user avatar"
+    },
+    {
+      "url": "https://github.com/pawanjay176.png",
+      "reason": "GitHub user avatar"
+    },
+    {
+      "url": "https://github.com/naoey.png",
+      "reason": "GitHub user avatar"
+    },
+    {
+      "url": "https://github.com/carstengehling.png",
+      "reason": "GitHub user avatar"
+    },
+    {
+      "url": "https://github.com/Xetera.png",
+      "reason": "GitHub user avatar"
+    },
+    {
+      "url": "https://github.com/nartc.png",
+      "reason": "GitHub user avatar"
+    },
+    {
+      "url": "https://github.com/matejcik.png",
+      "reason": "GitHub user avatar"
+    },
+    {
+      "url": "https://github.com/lucatume.png",
+      "reason": "GitHub user avatar"
+    },
+    {
+      "url": "https://github.com/escrafford.png",
+      "reason": "GitHub user avatar"
+    },
+    {
+      "url": "https://github.com/IvanZuy.png",
+      "reason": "GitHub user avatar"
+    },
+    {
+      "url": "https://github.com/ava1ar.png",
+      "reason": "GitHub user avatar"
+    },
+    {
+      "url": "https://github.com/pedropombeiro.png",
+      "reason": "GitHub user avatar"
+    },
+    {
+      "url": "https://github.com/bburgy.png",
+      "reason": "GitHub user avatar"
+    },
+    {
+      "url": "https://github.com/JoeKlemmer.png",
+      "reason": "GitHub user avatar"
+    },
+    {
+      "url": "https://github.com/tobi.png",
+      "reason": "GitHub user avatar"
+    },
+    {
+      "url": "https://github.com/benbfortis.png",
+      "reason": "GitHub user avatar"
+    },
+    {
+      "url": "https://github.com/jakewarren.png",
+      "reason": "GitHub user avatar"
+    },
+    {
+      "url": "https://github.com/tgpholly.png",
+      "reason": "GitHub user avatar"
+    },
+    {
+      "url": "https://github.com/Tommylans.png",
+      "reason": "GitHub user avatar"
+    },
+    {
+      "url": "https://github.com/socketbox.png",
+      "reason": "GitHub user avatar"
+    },
+    {
+      "url": "https://github.com/bitprophet.png",
+      "reason": "GitHub user avatar"
+    },
+    {
+      "url": "https://github.com/tayleighr.png",
+      "reason": "GitHub user avatar"
+    },
+    {
+      "url": "https://github.com/Novakov.png",
+      "reason": "GitHub user avatar"
+    },
+    {
+      "url": "https://github.com/jhillyerd.png",
+      "reason": "GitHub user avatar"
+    },
+    {
+      "url": "https://github.com/nekhaevskiy.png",
+      "reason": "GitHub user avatar"
+    },
+    {
+      "url": "https://github.com/reivilibre.png",
+      "reason": "GitHub user avatar"
+    },
+    {
+      "url": "https://github.com/BSteffaniak.png",
+      "reason": "GitHub user avatar"
+    },
+    {
+      "url": "https://github.com/smangels.png",
+      "reason": "GitHub user avatar"
+    },
+    {
+      "url": "https://github.com/amslezak.png",
+      "reason": "GitHub user avatar"
+    },
+    {
+      "url": "https://github.com/mkock.png",
+      "reason": "GitHub user avatar"
+    },
+    {
+      "url": "https://github.com/danielkokott.png",
+      "reason": "GitHub user avatar"
+    },
+    {
+      "url": "https://github.com/heijmans.png",
+      "reason": "GitHub user avatar"
+    },
+    {
+      "url": "https://github.com/knowald.png",
+      "reason": "GitHub user avatar"
+    },
+    {
+      "url": "https://github.com/ethanjli.png",
+      "reason": "GitHub user avatar"
+    },
+    {
+      "url": "https://github.com/phubaba.png",
+      "reason": "GitHub user avatar"
+    },
+    {
+      "url": "https://github.com/neunkasulle.png",
+      "reason": "GitHub user avatar"
+    },
+    {
+      "url": "https://github.com/RVxLab.png",
+      "reason": "GitHub user avatar"
+    },
+    {
+      "url": "https://github.com/FrederickGeek8.png",
+      "reason": "GitHub user avatar"
+    },
+    {
+      "url": "https://github.com/ezdac.png",
+      "reason": "GitHub user avatar"
+    },
+    {
+      "url": "https://github.com/amalavet.png",
+      "reason": "GitHub user avatar"
+    },
+    {
+      "url": "https://github.com/lppassos.png",
+      "reason": "GitHub user avatar"
+    },
+    {
+      "url": "https://github.com/neilcode.png",
+      "reason": "GitHub user avatar"
+    },
+    {
+      "url": "https://github.com/dhh.png",
+      "reason": "GitHub user avatar"
+    },
+    {
+      "url": "https://github.com/ethanfischer.png",
+      "reason": "GitHub user avatar"
+    },
+    {
+      "url": "https://github.com/poshboytl.png",
+      "reason": "GitHub user avatar"
+    },
+    {
+      "url": "https://github.com/roesnera.png",
+      "reason": "GitHub user avatar"
+    },
+    {
+      "url": "https://github.com/seven1m.png",
+      "reason": "GitHub user avatar"
+    },
+    {
+      "url": "https://github.com/sgoridotla1.png",
+      "reason": "GitHub user avatar"
+    },
+    {
+      "url": "https://github.com/ADIX7.png",
+      "reason": "GitHub user avatar"
+    },
+    {
+      "url": "https://github.com/serranomorante.png",
+      "reason": "GitHub user avatar"
+    },
+    {
+      "url": "https://github.com/kiriDevs.png",
+      "reason": "GitHub user avatar"
+    },
+    {
+      "url": "https://github.com/StevenMasini.png",
+      "reason": "GitHub user avatar"
+    },
+    {
+      "url": "https://github.com/bjornevik.png",
+      "reason": "GitHub user avatar"
+    },
+    {
+      "url": "https://github.com/moberst.png",
+      "reason": "GitHub user avatar"
+    },
+    {
+      "url": "https://github.com/adam-e-trepanier.png",
+      "reason": "GitHub user avatar"
+    },
+    {
+      "url": "https://github.com/arkalon76.png",
+      "reason": "GitHub user avatar"
+    },
+    {
+      "url": "https://github.com/Djuuu.png",
+      "reason": "GitHub user avatar"
+    },
+    {
+      "url": "https://github.com/ellord.png",
+      "reason": "GitHub user avatar"
+    },
+    {
+      "url": "https://github.com/EdgarPost.png",
+      "reason": "GitHub user avatar"
+    },
+    {
+      "url": "https://github.com/caillou.png",
+      "reason": "GitHub user avatar"
+    },
+    {
+      "url": "https://github.com/mebezac.png",
+      "reason": "GitHub user avatar"
+    },
+    {
+      "url": "https://github.com/Tom94.png",
+      "reason": "GitHub user avatar"
+    },
+    {
+      "url": "https://github.com/carlassmann.png",
+      "reason": "GitHub user avatar"
+    },
+    {
+      "url": "https://github.com/moodyhunter.png",
+      "reason": "GitHub user avatar"
+    },
+    {
+      "url": "https://github.com/elithper.png",
+      "reason": "GitHub user avatar"
+    },
+    {
+      "url": "https://github.com/LasseBloch.png",
+      "reason": "GitHub user avatar"
+    },
+    {
+      "url": "https://github.com/slavshik.png",
+      "reason": "GitHub user avatar"
+    },
+    {
+      "url": "https://github.com/aidalgol.png",
+      "reason": "GitHub user avatar"
+    },
+    {
+      "url": "https://github.com/mbienkowsk.png",
+      "reason": "GitHub user avatar"
+    },
+    {
+      "url": "https://github.com/joshuawootonn.png",
+      "reason": "GitHub user avatar"
+    },
+    {
+      "url": "https://github.com/I4nJ.png",
+      "reason": "GitHub user avatar"
+    },
+    {
+      "url": "https://github.com/sandviklee.png",
+      "reason": "GitHub user avatar"
+    },
+    {
+      "url": "https://github.com/glagnar.png",
+      "reason": "GitHub user avatar"
+    },
+    {
+      "url": "https://github.com/skrzepto.png",
+      "reason": "GitHub user avatar"
+    },
+    {
+      "url": "https://github.com/unnawut.png",
+      "reason": "GitHub user avatar"
+    },
+    {
+      "url": "https://github.com/wortmanb.png",
+      "reason": "GitHub user avatar"
+    },
+    {
+      "url": "https://github.com/simoncdna.png",
+      "reason": "GitHub user avatar"
+    },
+    {
+      "url": "https://github.com/andre-lameirinhas.png",
+      "reason": "GitHub user avatar"
+    },
+    {
+      "url": "https://github.com/SVappsLAB.png",
+      "reason": "GitHub user avatar"
+    },
+    {
+      "url": "https://github.com/ooojustin.png",
+      "reason": "GitHub user avatar"
+    },
+    {
+      "url": "https://github.com/mayfieldiv.png",
+      "reason": "GitHub user avatar"
+    },
+    {
+      "url": "https://github.com/somaholiday.png",
+      "reason": "GitHub user avatar"
+    },
+    {
+      "url": "https://github.com/drew-council.png",
+      "reason": "GitHub user avatar"
+    },
+    {
+      "url": "https://github.com/dessalines.png",
+      "reason": "GitHub user avatar"
+    },
+    {
+      "url": "https://github.com/asukaminato0721.png",
+      "reason": "GitHub user avatar"
+    },
+    {
+      "url": "https://github.com/felipeospina21.png",
+      "reason": "GitHub user avatar"
+    },
+    {
+      "url": "https://github.com/riccardoNovaglia.png",
+      "reason": "GitHub user avatar"
+    },
+    {
+      "url": "https://github.com/rbuchberger.png",
+      "reason": "GitHub user avatar"
+    },
+    {
+      "url": "https://github.com/gintsgints.png",
+      "reason": "GitHub user avatar"
+    },
+    {
+      "url": "https://github.com/tyamori.png",
+      "reason": "GitHub user avatar"
+    },
+    {
+      "url": "https://github.com/fogrye.png",
+      "reason": "GitHub user avatar"
+    },
+    {
+      "url": "https://github.com/ShGKme.png",
+      "reason": "GitHub user avatar"
+    },
+    {
+      "url": "https://github.com/jccint.png",
+      "reason": "GitHub user avatar"
+    },
+    {
+      "url": "https://github.com/odysseyalive.png",
+      "reason": "GitHub user avatar"
+    },
+    {
+      "url": "https://github.com/CarlosElizalde98.png",
+      "reason": "GitHub user avatar"
+    },
+    {
+      "url": "https://github.com/darrenspurgeon.png",
+      "reason": "GitHub user avatar"
+    },
+    {
+      "url": "https://github.com/nestor-custodio.png",
+      "reason": "GitHub user avatar"
+    },
+    {
+      "url": "https://i.imgur.com/sVEktDn.png",
+      "reason": "thumbnail linking to a video on youtu.be"
+    },
+    {
+      "url": "https://repology.org/badge/vertical-allrepos/lazygit.svg?columns=3",
+      "reason": "badge/stats service (repology.org)"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/jesseduffield/lazygit/assets/discord.png",
+      "reason": "not product media (\"Contributing\" section)"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/jesseduffield/lazygit/assets/demo/amend_old_commit-compressed.gif",
+      "reason": "not used (limit 6 videos)"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/jesseduffield/lazygit/assets/demo/filter-compressed.gif",
+      "reason": "not used (limit 6 videos)"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/jesseduffield/lazygit/assets/demo/custom_command-compressed.gif",
+      "reason": "not used (limit 6 videos)"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/jesseduffield/lazygit/assets/demo/worktree_create_from_branches-compressed.gif",
+      "reason": "not used (limit 6 videos)"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/jesseduffield/lazygit/assets/demo/custom_patch-compressed.gif",
+      "reason": "not used (limit 6 videos)"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/jesseduffield/lazygit/assets/demo/rebase_onto-compressed.gif",
+      "reason": "not used (limit 6 videos)"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/jesseduffield/lazygit/assets/demo/undo-compressed.gif",
+      "reason": "not used (limit 6 videos)"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/jesseduffield/lazygit/assets/demo/commit_graph-compressed.gif",
+      "reason": "not used (limit 6 videos)"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/jesseduffield/lazygit/assets/demo/diff_commits-compressed.gif",
+      "reason": "not used (limit 6 videos)"
+    }
+  ],
+  "readme": {
+    "intro": "A simple terminal UI for git commands",
+    "highlights": [
+      "Features",
+      "Usage",
+      "Installation"
+    ],
+    "blocks": [
+      {
+        "type": "media",
+        "mediaId": "logo-01"
+      },
+      {
+        "type": "paragraph",
+        "text": "A simple terminal UI for git commands"
+      },
+      {
+        "type": "media",
+        "mediaId": "video-01"
+      },
+      {
+        "type": "heading",
+        "depth": 2,
+        "text": "Elevator Pitch"
+      },
+      {
+        "type": "paragraph",
+        "text": "Rant time: You've heard it before, git is powerful, but what good is that power when everything is so damn hard to do? Interactive rebasing requires you to edit a goddamn TODO file in your editor? Are you kidding me? To stage part of a file you need to use a command line program to step through each hunk and if a hunk can't be split down any further but contains code you don't want to stage, you have to edit an arcane patch file by hand? Are you KIDDING me?! Sometimes you get asked to stash your changes when switching branches only to realise that after you switch and unstash that there weren't even any conflicts and it would have been fine to just checkout the branch directly? YOU HAVE GOT TO BE KIDDING ME!"
+      },
+      {
+        "type": "paragraph",
+        "text": "If you're a mere mortal like me and you're tired of hearing how powerful git is when in your daily life it's a powerful pain in your ass, lazygit might be for you."
+      },
+      {
+        "type": "heading",
+        "depth": 2,
+        "text": "Features"
+      },
+      {
+        "type": "heading",
+        "depth": 3,
+        "text": "Stage individual lines"
+      },
+      {
+        "type": "paragraph",
+        "text": "Press space on the selected line to stage it, or press `v` to start selecting a range of lines. You can also press `a` to select the entirety of the current hunk."
+      },
+      {
+        "type": "media",
+        "mediaId": "video-02"
+      },
+      {
+        "type": "heading",
+        "depth": 3,
+        "text": "Interactive Rebase"
+      },
+      {
+        "type": "paragraph",
+        "text": "Press `i` to start an interactive rebase. Then squash (`s`), fixup (`f`), drop (`d`), edit (`e`), move up (`ctrl+k`) or move down (`ctrl+j`) any of the TODO commits, before continuing the rebase by bringing up the rebase options menu with `m` and then selecting `continue`."
+      },
+      {
+        "type": "paragraph",
+        "text": "You can also perform any of these actions as a once-off (e.g. pressing `s` on a commit to squash it) without explicitly starting a rebase."
+      },
+      {
+        "type": "paragraph",
+        "text": "This demo also uses shift+down to select a range of commits to move and fixup."
+      },
+      {
+        "type": "media",
+        "mediaId": "video-03"
+      },
+      {
+        "type": "heading",
+        "depth": 3,
+        "text": "Cherry-pick"
+      },
+      {
+        "type": "paragraph",
+        "text": "Press `shift+c` on a commit to copy it and press `shift+v` to paste (cherry-pick) it."
+      },
+      {
+        "type": "media",
+        "mediaId": "video-04"
+      },
+      {
+        "type": "heading",
+        "depth": 3,
+        "text": "Bisect"
+      },
+      {
+        "type": "paragraph",
+        "text": "Press `b` in the commits view to mark a commit as good/bad in order to begin a git bisect."
+      },
+      {
+        "type": "heading",
+        "depth": 2,
+        "text": "Tutorials"
+      },
+      {
+        "type": "media",
+        "mediaId": null
+      },
+      {
+        "type": "list",
+        "ordered": false,
+        "items": [
+          "15 Lazygit Features in 15 Minutes",
+          "Basics Tutorial",
+          "Rebase Magic Tutorial"
+        ]
+      },
+      {
+        "type": "heading",
+        "depth": 2,
+        "text": "Installation"
+      },
+      {
+        "type": "media",
+        "mediaId": null
+      },
+      {
+        "type": "paragraph",
+        "text": "Most of the above packages are maintained by third parties so be sure to vet them yourself and confirm that the maintainer is a trustworthy looking person who attends local sports games and gives back to their communities with barbeque fundraisers etc"
+      },
+      {
+        "type": "heading",
+        "depth": 3,
+        "text": "Binary Releases"
+      },
+      {
+        "type": "paragraph",
+        "text": "For Windows, Mac OS(10.12+) or Linux, you can download a binary release here."
+      },
+      {
+        "type": "heading",
+        "depth": 3,
+        "text": "Dev container feature"
+      },
+      {
+        "type": "paragraph",
+        "text": "If you want to use lazygit in e.g. one of your GitHub Codespaces, there is a third-party dev container feature based on the binary releases mentioned above."
+      },
+      {
+        "type": "heading",
+        "depth": 3,
+        "text": "Homebrew"
+      },
+      {
+        "type": "paragraph",
+        "text": "It works with Linux, too."
+      },
+      {
+        "type": "code",
+        "lang": "sh",
+        "text": "brew install lazygit"
+      },
+      {
+        "type": "heading",
+        "depth": 3,
+        "text": "MacPorts"
+      },
+      {
+        "type": "paragraph",
+        "text": "Latest version built from github releases. Tap:"
+      },
+      {
+        "type": "code",
+        "lang": "",
+        "text": "sudo port install lazygit"
+      },
+      {
+        "type": "heading",
+        "depth": 3,
+        "text": "Void Linux"
+      },
+      {
+        "type": "heading",
+        "depth": 2,
+        "text": "Usage"
+      },
+      {
+        "type": "paragraph",
+        "text": "Call `lazygit` in your terminal inside a git repository."
+      },
+      {
+        "type": "code",
+        "lang": "sh",
+        "text": "$ lazygit"
+      },
+      {
+        "type": "paragraph",
+        "text": "If you want, you can also add an alias for this with `echo \"alias lg='lazygit'\" >> ~/.zshrc` (or whichever rc file you're using)."
+      },
+      {
+        "type": "heading",
+        "depth": 3,
+        "text": "Keybindings"
+      },
+      {
+        "type": "paragraph",
+        "text": "You can check out the list of keybindings here."
+      },
+      {
+        "type": "heading",
+        "depth": 3,
+        "text": "Changing Directory On Exit"
+      },
+      {
+        "type": "paragraph",
+        "text": "If you change repos in lazygit and want your shell to change directory into that repo on exiting lazygit, add this to your `~/.zshrc` (or other rc file):"
+      },
+      {
+        "type": "code",
+        "lang": "",
+        "text": "lg()\n{\n    export LAZYGIT_NEW_DIR_FILE=~/.lazygit/newdir\n\n    lazygit \"$@\"\n\n    if [ -f $LAZYGIT_NEW_DIR_FILE ]; then\n            cd \"$(cat $LAZYGIT_NEW_DIR_FILE)\"\n            rm -f $LAZYGIT_NEW_DIR_FILE > /dev/null\n    fi\n}"
+      },
+      {
+        "type": "paragraph",
+        "text": "Then `source ~/.zshrc` and from now on when you call `lg` and exit you'll switch directories to whatever you were in inside lazygit. To override this behaviour you can exit using `shift+Q` rather than just `q`."
+      },
+      {
+        "type": "heading",
+        "depth": 3,
+        "text": "Undo/Redo"
+      },
+      {
+        "type": "paragraph",
+        "text": "See the docs"
+      },
+      {
+        "type": "heading",
+        "depth": 2,
+        "text": "Configuration"
+      },
+      {
+        "type": "paragraph",
+        "text": "Check out the configuration docs."
+      },
+      {
+        "type": "heading",
+        "depth": 3,
+        "text": "Custom Diff Renderers"
+      },
+      {
+        "type": "paragraph",
+        "text": "See the docs"
+      },
+      {
+        "type": "heading",
+        "depth": 3,
+        "text": "Custom Commands"
+      },
+      {
+        "type": "paragraph",
+        "text": "If lazygit is missing a feature, there's a good chance you can implement it yourself with a custom command!"
+      },
+      {
+        "type": "paragraph",
+        "text": "See the docs"
+      }
+    ]
+  },
+  "terminal": {
+    "commands": [
+      {
+        "cmd": "brew install lazygit",
+        "output": [],
+        "kind": "install"
+      },
+      {
+        "cmd": "lazygit",
+        "output": [],
+        "kind": "usage"
+      },
+      {
+        "cmd": "lazygit --version",
+        "output": [],
+        "kind": "usage"
+      }
+    ],
+    "binaries": [
+      "lazygit",
+      "terra-release"
+    ],
+    "cliSignals": [
+      "topics: cli, terminal",
+      "2 README commands invoke `lazygit`"
+    ]
+  },
+  "site": null,
+  "warnings": []
+}

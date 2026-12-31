@@ -1,0 +1,185 @@
+{
+  "_todo": "Fill in hook, captionBeats (2-3 lines) and voiceoverScript (60-85 words), then run: pnpm reel render jqlang-jq",
+  "hook": "Like sed, but for JSON",
+  "captionBeats": [
+    "One filter, one field",
+    "Slice, map, transform",
+    "Prebuilt, zero dependencies"
+  ],
+  "voiceoverScript": "Someone made JSON in the terminal actually painless. Need one field from a giant JSON file? One short filter pulls it out. Slice, map, and transform data right in your shell. Prebuilt binaries, zero dependencies. It's called jq, a lightweight command-line JSON processor, like sed, awk, and grep, but for JSON. It's open source, written in C, and maintained by the jqlang community. Link's in the comments.",
+  "post": {
+    "title": "jq: the sed-style tool for JSON in your terminal",
+    "pitch": "A tiny C-based CLI lets you slice, filter and transform JSON right from your shell. Grab a single field from a massive file with one short filter, and use prebuilt standalone binaries with zero runtime dependencies. 🚀",
+    "hashtags": [
+      "#opensource",
+      "#devtools",
+      "#cprogramming",
+      "#json",
+      "#cli"
+    ]
+  },
+  "pronunciations": {
+    "jq": "J Q",
+    "jqlang": "J Q lang",
+    "sed": "said"
+  },
+  "version": 1,
+  "slug": "jqlang-jq",
+  "createdAt": "2026-10-02T21:12:47.156Z",
+  "updatedAt": "2026-10-05T15:33:27.051Z",
+  "repo": {
+    "owner": "jqlang",
+    "name": "jq",
+    "fullName": "jqlang/jq",
+    "url": "https://github.com/jqlang/jq",
+    "description": "Command-line JSON processor",
+    "stars": 35743,
+    "forks": 3504,
+    "language": "C",
+    "topics": [
+      "jq"
+    ],
+    "homepage": "https://jqlang.org/",
+    "defaultBranch": "master",
+    "license": null,
+    "lastCommitAt": "2026-10-01T06:39:23Z",
+    "archived": false,
+    "readmePath": "README.md"
+  },
+  "owner": {
+    "login": "jqlang",
+    "name": null,
+    "type": "Organization",
+    "url": "https://github.com/jqlang",
+    "avatarUrl": "https://avatars.githubusercontent.com/u/104800540?v=4",
+    "avatarFile": "assets/avatar.png",
+    "twitter": null
+  },
+  "tier": {
+    "chosen": "R",
+    "candidates": [
+      "C",
+      "R"
+    ],
+    "reason": "README tour: 7 text blocks in README. Preferred over C (homepage https://jqlang.org/) because this is a CLI tool (description \"Command-line JSON processor\"), whose homepage is likely docs rather than a visual demo",
+    "overridden": false
+  },
+  "media": [],
+  "filtered": [],
+  "readme": {
+    "intro": "`jq` is a lightweight and flexible command-line JSON processor akin to `sed`,`awk`,`grep`, and friends for JSON data. It's written in portable C and has zero runtime dependencies, allowing you to easily slice, filter, map, and transform structured data.",
+    "highlights": [
+      "Example: Extracting the version from a `package.json` file",
+      "Installation"
+    ],
+    "blocks": [
+      {
+        "type": "heading",
+        "depth": 1,
+        "text": "jq"
+      },
+      {
+        "type": "paragraph",
+        "text": "`jq` is a lightweight and flexible command-line JSON processor akin to `sed`,`awk`,`grep`, and friends for JSON data. It's written in portable C and has zero runtime dependencies, allowing you to easily slice, filter, map, and transform structured data."
+      },
+      {
+        "type": "heading",
+        "depth": 2,
+        "text": "Documentation"
+      },
+      {
+        "type": "list",
+        "ordered": false,
+        "items": [
+          "**Official Documentation**: jqlang.org",
+          "**Try jq Online**: play.jqlang.org"
+        ]
+      },
+      {
+        "type": "heading",
+        "depth": 2,
+        "text": "Installation"
+      },
+      {
+        "type": "heading",
+        "depth": 3,
+        "text": "Prebuilt Binaries"
+      },
+      {
+        "type": "paragraph",
+        "text": "Download the latest releases from the GitHub release page. The platform-specific assets are standalone executables, not archives. On macOS and Linux, rename the downloaded file to `jq` and make it executable with `chmod +x jq`."
+      },
+      {
+        "type": "heading",
+        "depth": 3,
+        "text": "Docker Image"
+      },
+      {
+        "type": "paragraph",
+        "text": "Pull the jq image to start quickly with Docker."
+      },
+      {
+        "type": "heading",
+        "depth": 4,
+        "text": "Run with Docker"
+      },
+      {
+        "type": "heading",
+        "depth": 5,
+        "text": "Example: Extracting the version from a `package.json` file"
+      },
+      {
+        "type": "code",
+        "lang": "bash",
+        "text": "docker run --rm -i ghcr.io/jqlang/jq:latest < package.json '.version'"
+      },
+      {
+        "type": "heading",
+        "depth": 5,
+        "text": "Example: Extracting the version from a `package.json` file with a mounted volume"
+      },
+      {
+        "type": "code",
+        "lang": "bash",
+        "text": "docker run --rm -i -v \"$PWD:$PWD\" -w \"$PWD\" ghcr.io/jqlang/jq:latest '.version' package.json"
+      },
+      {
+        "type": "heading",
+        "depth": 3,
+        "text": "Building from source"
+      },
+      {
+        "type": "heading",
+        "depth": 4,
+        "text": "Dependencies"
+      },
+      {
+        "type": "list",
+        "ordered": false,
+        "items": [
+          "libtool",
+          "make",
+          "automake",
+          "autoconf"
+        ]
+      },
+      {
+        "type": "heading",
+        "depth": 4,
+        "text": "Instructions"
+      }
+    ]
+  },
+  "terminal": {
+    "commands": [],
+    "binaries": [
+      "jq"
+    ],
+    "cliSignals": []
+  },
+  "site": {
+    "url": "https://jqlang.org/",
+    "recording": null
+  },
+  "warnings": []
+}

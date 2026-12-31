@@ -1,0 +1,13 @@
+{
+  "owner": "charmbracelet",
+  "repo": "glow",
+  "branch": "main",
+  "readmePath": "README.md",
+  "topics": [
+    "cli",
+    "excitement",
+    "hacktoberfest",
+    "markdown"
+  ],
+  "homepage": ""
+}

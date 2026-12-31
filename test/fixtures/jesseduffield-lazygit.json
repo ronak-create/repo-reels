@@ -1,0 +1,12 @@
+{
+  "owner": "jesseduffield",
+  "repo": "lazygit",
+  "branch": "master",
+  "readmePath": "README.md",
+  "topics": [
+    "cli",
+    "git",
+    "terminal"
+  ],
+  "homepage": ""
+}

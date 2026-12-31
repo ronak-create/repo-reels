@@ -1,0 +1,102 @@
+name: Clock
+
+# Optional, for punctual posting: GitHub's cron runs late and drops runs. This starts the queue's
+# Publish run shortly after each posting slot, then starts the next Clock run. It goes in a PUBLIC
+# repo (free minutes, and environment wait timers), see queue-template/README.md.
+#   Variables: QUEUE_REPO (owner/name), SLOTS_UTC (posting times in UTC, e.g. "04:30,09:30,14:30")
+#   Secret:    QUEUE_TOKEN (fine-grained token: Actions read and write on the queue repo only)
+# Posting times must be at least 5 hours apart. Start it once: gh workflow run clock.yml
+on:
+  workflow_dispatch:
+    inputs:
+      wait:
+        description: "Wait first: none, short (4h40m, clock-short) or long (13h40m, clock-long)"
+        type: choice
+        options: [none, short, long]
+        default: none
+
+permissions:
+  actions: write
+
+jobs:
+  short:
+    if: inputs.wait == 'short'
+    runs-on: ubuntu-latest
+    environment: clock-short
+    steps:
+      - run: echo "waited 4h40m"
+
+  long:
+    if: inputs.wait == 'long'
+    runs-on: ubuntu-latest
+    environment: clock-long
+    steps:
+      - run: echo "waited 13h40m"
+
+  tick:
+    needs: [short, long]
+    if: ${{ !cancelled() && !failure() }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 360
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - name: Only one chain
+        id: solo
+        run: |
+          # Two chains (say, a hand kick while one waits): the newer one stops, the older one goes on.
+          older=$(gh run list -R "$GITHUB_REPOSITORY" -w clock.yml -L 50 --json databaseId,status \
+            --jq "[.[] | select(.status != \"completed\" and .databaseId < $GITHUB_RUN_ID)] | length")
+          echo "older=$older" >> "$GITHUB_OUTPUT"
+          [ "$older" = 0 ] || echo "An older Clock run is still going; this one stops."
+
+      - name: Plan
+        id: plan
+        if: steps.solo.outputs.older == '0'
+        env:
+          SLOTS_UTC: ${{ vars.SLOTS_UTC }}
+        run: |
+          node -e '
+            // Each slot, plus 7 minutes.
+            const slots = process.env.SLOTS_UTC.split(",").map((s) => { const [h, m] = s.trim().split(":").map(Number); return (h * 60 + m + 7) % 1440; }).sort((a, b) => a - b);
+            const next = (from) => {
+              const d = new Date(from);
+              for (let day = 0; day < 3; day++)
+                for (const min of slots) {
+                  const t = Date.UTC(d.getUTCFullYear(), d.getUTCMonth(), d.getUTCDate() + day, 0, min);
+                  if (t >= from) return t;
+                }
+            };
+            const now = Date.now();
+            const slot = next(now - 60 * 60e3); // up to an hour late still counts as this slot
+            const wait = Math.max(0, slot - now);
+            let out;
+            if (wait > 350 * 60e3) out = { fire: false, sleep: 0, then: "short" }; // too far: hop closer
+            else {
+              const gap = next(slot + 60e3) - slot;
+              out = { fire: true, sleep: Math.round(wait / 1000), then: gap >= 14 * 3600e3 ? "long" : "short" };
+            }
+            console.log(`slot ${new Date(slot).toISOString()}:`, JSON.stringify(out));
+            require("fs").appendFileSync(process.env.GITHUB_OUTPUT,
+              Object.entries(out).map(([k, v]) => `${k}=${v}\n`).join(""));
+          '
+
+      - name: Sleep until the slot
+        if: steps.plan.outputs.fire == 'true'
+        run: sleep ${{ steps.plan.outputs.sleep }}
+
+      - name: Start Publish
+        if: steps.plan.outputs.fire == 'true'
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ secrets.QUEUE_TOKEN }}
+        run: gh workflow run publish.yml -R "${{ vars.QUEUE_REPO }}"
+
+      - name: Start the next Clock run
+        if: steps.solo.outputs.older == '0'
+        run: |
+          for i in 1 2 3 4 5; do
+            gh workflow run clock.yml -R "$GITHUB_REPOSITORY" -f wait=${{ steps.plan.outputs.then }} && exit 0
+            sleep 60
+          done
+          exit 1

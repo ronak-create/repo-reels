@@ -1,0 +1,21 @@
+{
+  "owner": "ronak-create",
+  "repo": "FableCut",
+  "branch": "main",
+  "readmePath": "README.md",
+  "topics": [
+    "ai-agent",
+    "canvas",
+    "claude",
+    "ffmpeg",
+    "javascript",
+    "llm",
+    "mcp",
+    "nle",
+    "reels",
+    "video-editing",
+    "video-editor",
+    "zero-dependency"
+  ],
+  "homepage": "fablecut.space"
+}

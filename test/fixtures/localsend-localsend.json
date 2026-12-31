@@ -1,0 +1,13 @@
+{
+  "owner": "localsend",
+  "repo": "localsend",
+  "branch": "main",
+  "readmePath": "README.md",
+  "topics": [
+    "dart",
+    "file-sharing",
+    "flutter",
+    "flutter-apps"
+  ],
+  "homepage": "https://localsend.org"
+}

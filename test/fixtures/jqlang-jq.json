@@ -1,0 +1,10 @@
+{
+  "owner": "jqlang",
+  "repo": "jq",
+  "branch": "master",
+  "readmePath": "README.md",
+  "topics": [
+    "jq"
+  ],
+  "homepage": "https://jqlang.org"
+}

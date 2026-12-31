@@ -1,0 +1,368 @@
+{
+  "_todo": "Fill in hook, captionBeats (2-3 lines) and voiceoverScript (60-85 words), then run: pnpm reel render localsend-localsend",
+  "hook": "AirDrop for every device",
+  "captionBeats": [
+    "Share with no internet",
+    "Works on every platform",
+    "Every transfer encrypted"
+  ],
+  "voiceoverScript": "Someone built AirDrop for every device, and it's free. Send files and messages to nearby devices with no internet at all. iPhone to Windows? Android to Mac? It works on every platform. And every transfer is encrypted, start to finish. It's called LocalSend, a free AirDrop alternative that shares files straight over your local network, with no servers in between. It's made by the LocalSend team, open source and written in Dart. Link's in the comments.",
+  "post": {
+    "title": "LocalSend: AirDrop everywhere, no cloud needed",
+    "pitch": "LocalSend lets you share files and messages over your local network without any internet or third-party servers. It works on iPhone, Android, Windows, macOS and encrypts every transfer with HTTPS. Just open the app and start sending.",
+    "hashtags": [
+      "#opensource",
+      "#dart",
+      "#flutter",
+      "#filesharing",
+      "#crossplatform"
+    ]
+  },
+  "pronunciations": {
+    "LocalSend": "local send"
+  },
+  "version": 1,
+  "slug": "localsend-localsend",
+  "createdAt": "2026-10-02T21:12:40.277Z",
+  "updatedAt": "2026-10-05T15:33:06.334Z",
+  "repo": {
+    "owner": "localsend",
+    "name": "localsend",
+    "fullName": "localsend/localsend",
+    "url": "https://github.com/localsend/localsend",
+    "description": "An open-source cross-platform alternative to AirDrop",
+    "stars": 93346,
+    "forks": 5222,
+    "language": "Dart",
+    "topics": [
+      "dart",
+      "file-sharing",
+      "flutter",
+      "flutter-apps"
+    ],
+    "homepage": "https://localsend.org/",
+    "defaultBranch": "main",
+    "license": "Apache-2.0",
+    "lastCommitAt": "2026-10-03T01:39:51Z",
+    "archived": false,
+    "readmePath": "README.md"
+  },
+  "owner": {
+    "login": "localsend",
+    "name": "LocalSend",
+    "type": "Organization",
+    "url": "https://github.com/localsend",
+    "avatarUrl": "https://avatars.githubusercontent.com/u/120677616?v=4",
+    "avatarFile": "assets/avatar.png",
+    "twitter": null
+  },
+  "tier": {
+    "chosen": "B",
+    "candidates": [
+      "B",
+      "C",
+      "R"
+    ],
+    "reason": "screenshots (Ken Burns): 2 screenshots in README",
+    "overridden": false
+  },
+  "media": [
+    {
+      "id": "image-01",
+      "role": "screenshot",
+      "kind": "image",
+      "file": "assets/image-01.png",
+      "sourceUrl": "https://localsend.org/img/screenshot-iphone.webp",
+      "width": 395,
+      "height": 800,
+      "duration": 0,
+      "sourceDuration": 0,
+      "alt": "iPhone screenshot",
+      "section": "Screenshots",
+      "readmeOrder": 4
+    },
+    {
+      "id": "image-02",
+      "role": "screenshot",
+      "kind": "image",
+      "file": "assets/image-02.png",
+      "sourceUrl": "https://localsend.org/img/screenshot-pc.webp",
+      "width": 2000,
+      "height": 1182,
+      "duration": 0,
+      "sourceDuration": 0,
+      "alt": "PC screenshot",
+      "section": "Screenshots",
+      "readmeOrder": 5
+    }
+  ],
+  "filtered": [
+    {
+      "url": "https://github.com/localsend/localsend/actions/workflows/ci.yml/badge.svg",
+      "reason": "CI status badge"
+    },
+    {
+      "url": "https://hosted.weblate.org/widget/localsend/app/svg-badge.svg",
+      "reason": "badge-like URL"
+    },
+    {
+      "url": "https://repology.org/badge/tiny-repos/localsend.svg",
+      "reason": "badge/stats service (repology.org)"
+    },
+    {
+      "url": "https://localsend.org/img/sponsors/tesmu.svg",
+      "reason": "SVG (badge/logo-like, not usable as video)"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/localsend/localsend/main/support/docs/dependency-hierarchy.svg",
+      "reason": "SVG (badge/logo-like, not usable as video)"
+    },
+    {
+      "url": "https://hosted.weblate.org/widget/localsend/app/multi-auto.svg",
+      "reason": "SVG (badge/logo-like, not usable as video)"
+    },
+    {
+      "url": "https://contrib.rocks/image?repo=localsend/localsend",
+      "reason": "badge/stats service (contrib.rocks)"
+    }
+  ],
+  "readme": {
+    "intro": "LocalSend is a free, open-source app that allows you to securely share files and messages with nearby devices over your local network without needing an internet connection.",
+    "highlights": [
+      "About",
+      "Getting Started",
+      "Download"
+    ],
+    "blocks": [
+      {
+        "type": "heading",
+        "depth": 1,
+        "text": "LocalSend"
+      },
+      {
+        "type": "paragraph",
+        "text": "LocalSend is a free, open-source app that allows you to securely share files and messages with nearby devices over your local network without needing an internet connection."
+      },
+      {
+        "type": "heading",
+        "depth": 2,
+        "text": "About"
+      },
+      {
+        "type": "paragraph",
+        "text": "LocalSend is a cross-platform app that enables secure communication between devices using a REST API and HTTPS encryption. Unlike other messaging apps that rely on external servers, LocalSend doesn't require an internet connection or third-party servers, making it a fast and reliable solution for local communication."
+      },
+      {
+        "type": "heading",
+        "depth": 2,
+        "text": "Screenshots"
+      },
+      {
+        "type": "heading",
+        "depth": 2,
+        "text": "Download"
+      },
+      {
+        "type": "media",
+        "mediaId": null
+      },
+      {
+        "type": "paragraph",
+        "text": "It is recommended to download the app either from an app store or from a package manager because the app does not have an auto-update."
+      },
+      {
+        "type": "paragraph",
+        "text": "Read more about distribution channels."
+      },
+      {
+        "type": "paragraph",
+        "text": "Windows binaries are signed. Read more about the Code signing policy."
+      },
+      {
+        "type": "quote",
+        "text": "**Unofficial MSIX preview:** you can try builds from the latest commits at localsend.ob-buff.dev. Stability is not guaranteed and all custom code tweaks are listed on that site."
+      },
+      {
+        "type": "heading",
+        "depth": 2,
+        "text": "Setup"
+      },
+      {
+        "type": "paragraph",
+        "text": "In most cases, LocalSend should work out of the box. However, if you are having trouble sending or receiving files, you may need to configure your firewall to allow LocalSend to communicate over your local network."
+      },
+      {
+        "type": "paragraph",
+        "text": "On Linux, for example with `ufw`: `sudo ufw allow 53317`. With `firewalld`: `sudo firewall-cmd --permanent --add-port=53317/tcp`, `sudo firewall-cmd --permanent --add-port=53317/udp`, then `sudo firewall-cmd --reload`."
+      },
+      {
+        "type": "paragraph",
+        "text": "Also make sure to disable AP isolation on your router. It should be usually disabled by default but some routers may have it enabled (especially guest networks). See troubleshooting for more information."
+      },
+      {
+        "type": "paragraph",
+        "text": "**Portable Mode**"
+      },
+      {
+        "type": "paragraph",
+        "text": "(Introduced in v1.13.0)"
+      },
+      {
+        "type": "heading",
+        "depth": 2,
+        "text": "How It Works"
+      },
+      {
+        "type": "paragraph",
+        "text": "LocalSend uses a secure communication protocol that allows devices to communicate with each other using a REST API. All data is sent securely over HTTPS, and the TLS/SSL certificate is generated on the fly on each device, ensuring maximum security."
+      },
+      {
+        "type": "paragraph",
+        "text": "For more information on the LocalSend Protocol, see the documentation."
+      },
+      {
+        "type": "heading",
+        "depth": 2,
+        "text": "Dependency Hierarchy"
+      },
+      {
+        "type": "media",
+        "mediaId": null
+      },
+      {
+        "type": "heading",
+        "depth": 2,
+        "text": "Getting Started"
+      },
+      {
+        "type": "paragraph",
+        "text": "To compile LocalSend from the source code, follow these steps:"
+      },
+      {
+        "type": "list",
+        "ordered": true,
+        "items": [
+          "Install Flutter directly or using fvm (see version required)",
+          "Install Rust",
+          "Clone the `LocalSend` repository",
+          "Run `cd app` to enter the app directory",
+          "Run `flutter pub get` to download dependencies",
+          "Run `flutter run` to start the app"
+        ]
+      },
+      {
+        "type": "quote",
+        "text": "LocalSend currently requires an older Flutter version (specified in .fvmrc) and thus build issues may be caused by a mismatch between the required and the (system-wide) installed Flutter version. To make development more consistent, LocalSend uses fvm to manage the project Flutter version. After installing `fvm`, run `fvm flutter` instead of `flutter`."
+      },
+      {
+        "type": "heading",
+        "depth": 2,
+        "text": "Command Line Interface"
+      },
+      {
+        "type": "paragraph",
+        "text": "The LocalSend CLI is a terminal client built on LocalSend Protocol v2. Run `localsend-cli --help` to see every available option and hotkey."
+      },
+      {
+        "type": "paragraph",
+        "text": "Use the `send` command with one or more files, directories, or a mixture of both:"
+      },
+      {
+        "type": "code",
+        "lang": "shell",
+        "text": "localsend-cli send report.pdf photo.jpg ./project-backup"
+      },
+      {
+        "type": "paragraph",
+        "text": "The command opens the discovered-device list; select the destination interactively and press Enter to start the transfer."
+      },
+      {
+        "type": "paragraph",
+        "text": "To select the destination without an interactive device list, pass its exact alias or IP address:"
+      },
+      {
+        "type": "heading",
+        "depth": 2,
+        "text": "Troubleshooting"
+      },
+      {
+        "type": "heading",
+        "depth": 2,
+        "text": "Building"
+      },
+      {
+        "type": "paragraph",
+        "text": "These commands are intended for maintainers only. Make sure to run them from the `app` directory."
+      },
+      {
+        "type": "heading",
+        "depth": 3,
+        "text": "Android"
+      },
+      {
+        "type": "paragraph",
+        "text": "Traditional APK"
+      },
+      {
+        "type": "code",
+        "lang": "bash",
+        "text": "flutter build apk"
+      },
+      {
+        "type": "paragraph",
+        "text": "AppBundle for Google Play"
+      },
+      {
+        "type": "code",
+        "lang": "bash",
+        "text": "flutter build appbundle"
+      },
+      {
+        "type": "heading",
+        "depth": 3,
+        "text": "iOS"
+      },
+      {
+        "type": "code",
+        "lang": "bash",
+        "text": "flutter build ipa"
+      },
+      {
+        "type": "heading",
+        "depth": 3,
+        "text": "macOS"
+      },
+      {
+        "type": "code",
+        "lang": "bash",
+        "text": "flutter build macos"
+      },
+      {
+        "type": "heading",
+        "depth": 3,
+        "text": "Windows"
+      },
+      {
+        "type": "paragraph",
+        "text": "**Traditional**"
+      },
+      {
+        "type": "code",
+        "lang": "bash",
+        "text": "flutter build windows"
+      }
+    ]
+  },
+  "terminal": {
+    "commands": [],
+    "binaries": [
+      "localsend"
+    ],
+    "cliSignals": []
+  },
+  "site": {
+    "url": "https://localsend.org/",
+    "recording": null
+  },
+  "warnings": []
+}

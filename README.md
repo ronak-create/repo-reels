@@ -162,6 +162,8 @@ the project's website (C), an animated terminal for command-line tools (D), else
 
 ## Licences to check before you use this
 
+- **This template** is MIT (see [LICENSE](LICENSE)). The bundled Nunito and JetBrains Mono fonts keep
+  their own SIL Open Font License.
 - **Remotion** (renders the video) is free for individuals and for companies of up to 3 people. A
   larger organisation needs a company licence: https://www.remotion.dev/license
 - **Supertonic** (the voice) is OpenRAIL-M, which requires saying the voice is generated. The captions

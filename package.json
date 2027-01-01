@@ -2,6 +2,7 @@
   "name": "repo-reels",
   "version": "0.0.0",
   "private": true,
+  "license": "MIT",
   "description": "Turn a GitHub repo into a vertical reel, review it in Discord, post it to Instagram.",
   "type": "module",
   "engines": {
